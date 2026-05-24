@@ -1,0 +1,8 @@
+{
+  "name": "vibeshow-shop",
+  "version": "1.0.0",
+  "description": "VibeShow Affiliate Store",
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
